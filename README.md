@@ -81,6 +81,7 @@ Works in the public domain have no copyright restrictions. This can be the resul
 - [Cost of Freedom](http://costoffreedom.cc/) - On the dream for a free culture.
 - [LibriVox](https://librivox.org/) - Audiobooks read by volunteers.
 - [Project Gutenberg](https://www.gutenberg.org/) - Thousands of ebooks mostly in the public domain, in a variety of formats.
+- [QingRead](https://qingread.com/) - Public domain classics from Project Gutenberg, split by chapter with short summaries and EPUB downloads.
 - [Standard Ebooks](https://standardebooks.org/) - Hundreds of classics, beautifully formatted and typeset.
 - [Wikisource: PD search](https://en.wikisource.org/w/index.php?search=incategory%3A%22cc-zero%7CPD-old%7CPD-old-70-1923%E2%80%8E%22&title=Special%3ASearch&profile=advanced&fulltext=1&advancedSearch-current=%7B%22namespaces%22%3A%5B100%2C102%2C106%2C114%2C0%5D%7D&ns100=1&ns102=1&ns106=1&ns114=1&ns0=1) - Thousands of PD books and texts.
 
